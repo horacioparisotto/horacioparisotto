@@ -16,6 +16,35 @@ Search · AI Agents · MCP · RAG · Evals · TypeScript · React · React Nativ
 
 ### Stack
 
+Each chip opens the repository where it's used.
+
+<p>
+  <a href="https://github.com/horacioparisotto/hybrid-search-go"><img src="assets/chips/chip-hybrid-search.png" height="30" alt="Hybrid Search"></a>
+  <a href="https://github.com/horacioparisotto/hybrid-search-go"><img src="assets/chips/chip-elasticsearch.png" height="30" alt="Elasticsearch"></a>
+  <a href="https://github.com/horacioparisotto/hybrid-search-go"><img src="assets/chips/chip-go.png" height="30" alt="Go"></a>
+  <a href="https://github.com/horacioparisotto/hybrid-search-go"><img src="assets/chips/chip-redis.png" height="30" alt="Redis"></a>
+  <a href="https://github.com/horacioparisotto/ai-catalog-classification"><img src="assets/chips/chip-evals.png" height="30" alt="Evals"></a>
+  <a href="https://github.com/horacioparisotto/ai-catalog-classification"><img src="assets/chips/chip-embeddings.png" height="30" alt="Embeddings"></a>
+  <a href="https://github.com/horacioparisotto/ai-catalog-classification"><img src="assets/chips/chip-human-in-the-loop.png" height="30" alt="Human-in-the-loop"></a>
+  <a href="https://github.com/horacioparisotto/ai-catalog-classification"><img src="assets/chips/chip-openai.png" height="30" alt="OpenAI"></a>
+  <a href="https://github.com/horacioparisotto/incident-remediation-agent"><img src="assets/chips/chip-mcp.png" height="30" alt="MCP"></a>
+  <a href="https://github.com/horacioparisotto/incident-remediation-agent"><img src="assets/chips/chip-ai-agents.png" height="30" alt="AI Agents"></a>
+  <a href="https://github.com/horacioparisotto/incident-remediation-agent"><img src="assets/chips/chip-tool-calling.png" height="30" alt="Tool Calling"></a>
+  <a href="https://github.com/horacioparisotto/incident-remediation-agent"><img src="assets/chips/chip-idempotency.png" height="30" alt="Idempotency"></a>
+  <a href="https://github.com/horacioparisotto/ai-security-camera-patterns"><img src="assets/chips/chip-rag.png" height="30" alt="RAG"></a>
+  <a href="https://github.com/horacioparisotto/ai-security-camera-patterns"><img src="assets/chips/chip-ai-vision.png" height="30" alt="AI Vision"></a>
+  <a href="https://github.com/horacioparisotto/ai-security-camera-patterns"><img src="assets/chips/chip-model-routing.png" height="30" alt="Model Routing"></a>
+  <a href="https://github.com/horacioparisotto/ai-security-camera-patterns"><img src="assets/chips/chip-ffmpeg.png" height="30" alt="FFmpeg"></a>
+  <a href="https://github.com/horacioparisotto/firestore-cost-patterns"><img src="assets/chips/chip-firebase.png" height="30" alt="Firebase"></a>
+  <a href="https://github.com/horacioparisotto/firestore-cost-patterns"><img src="assets/chips/chip-python.png" height="30" alt="Python"></a>
+  <a href="https://github.com/horacioparisotto/firestore-cost-patterns"><img src="assets/chips/chip-gemini.png" height="30" alt="Gemini"></a>
+  <a href="https://github.com/horacioparisotto/firestore-cost-patterns"><img src="assets/chips/chip-cost-optimization.png" height="30" alt="Cost Optimization"></a>
+  <a href="https://github.com/horacioparisotto/ai-code-review-agent"><img src="assets/chips/chip-claude-code.png" height="30" alt="Claude Code"></a>
+  <a href="https://github.com/horacioparisotto/marketplace-firebase-patterns"><img src="assets/chips/chip-react-native.png" height="30" alt="React Native"></a>
+  <a href="https://github.com/horacioparisotto/multiplayer-game-patterns"><img src="assets/chips/chip-phaser.png" height="30" alt="Phaser"></a>
+  <a href="https://github.com/horacioparisotto/multiplayer-game-patterns"><img src="assets/chips/chip-websockets.png" height="30" alt="WebSockets"></a>
+</p>
+
 **Languages:** TypeScript, JavaScript, Go, Python, C++ (ESP32 firmware), HTML, CSS
 
 **Frontend & Mobile:** React, Next.js, React Native (iOS & Android), Tailwind CSS, Redux, Zustand, React Query
