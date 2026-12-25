@@ -16,6 +16,8 @@ Search · AI Agents · MCP · RAG · Evals · TypeScript · React · React Nativ
 
 ### Stack
 
+<img src="assets/stack-logos.png" width="100%" alt="Core stack: TypeScript, React, Next.js, Node.js, Go, Python, PostgreSQL, Elasticsearch, Redis, Docker, Kubernetes, Google Cloud, Firebase, Claude">
+
 Each chip opens the repository where it's used.
 
 <p>
