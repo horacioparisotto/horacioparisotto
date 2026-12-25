@@ -3,7 +3,7 @@
 **Lead Engineer, Search & Discovery @ Tur.com · Senior Full-Stack & AI Engineer · Founder @ OurBlock.io**<br>
 Search · AI Agents · MCP · RAG · Evals · TypeScript · React · React Native · Next.js · Node.js · Go · Python · AWS · GCP
 
-6+ years shipping production software. I build search, AI agents and the systems around them, and measure what they change. Previously led 3 developers at Lit, a Forbes-featured startup · 2,700+ contributions in the last year.
+6+ years shipping production software. I build search, AI agents and the systems around them, and measure what they change. Previously led 3 developers at Lit, a Forbes-featured startup · 3,000+ contributions in the last year.
 
 <p>
   <a href="https://www.horacioparisotto.com"><img src="assets/btn-portfolio.png" height="40" alt="Portfolio"></a>
