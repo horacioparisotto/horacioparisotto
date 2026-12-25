@@ -5,7 +5,7 @@ Search · AI Agents · MCP · RAG · Evals · TypeScript · React · React Nativ
 
 6+ years shipping production software. I build search, AI agents and the systems around them, and measure what they change. Previously led 3 developers at Lit, a Forbes-featured startup · 2,700+ contributions in the last year.
 
-[Portfolio](https://www.horacioparisotto.com) · [LinkedIn](https://linkedin.com/in/horacioparisotto)
+[Portfolio](https://www.horacioparisotto.com) · [LinkedIn](https://linkedin.com/in/horacioparisotto) · [CV (PDF)](https://www.horacioparisotto.com/Horacio_Parisotto_CV.pdf)
 
 ---
 
