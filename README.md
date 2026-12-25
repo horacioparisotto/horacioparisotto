@@ -33,6 +33,23 @@ Search · AI Agents · MCP · RAG · Evals · TypeScript · React · React Nativ
 
 Each project links to a public repository with its core patterns as simplified, tested code, rewritten from scratch: no client code or data.
 
+<p>
+  <a href="https://github.com/horacioparisotto/hybrid-search-go"><img src="assets/tur.png" width="49%" alt="Tur.com: no-result searches 15% to 2.9% after hybrid search"></a>
+  <a href="https://github.com/horacioparisotto/scheduled-reports-patterns"><img src="assets/starlead.png" width="49%" alt="Starlead.app: 72 reports a week sent on their own to 36 clients"></a>
+</p>
+<p>
+  <a href="https://github.com/horacioparisotto/firestore-cost-patterns"><img src="assets/harristime.png" width="49%" alt="Harristime.ca: Firebase bill $28K to $78 a year"></a>
+  <a href="https://github.com/horacioparisotto/ai-security-camera-patterns"><img src="assets/ourblock.png" width="49%" alt="OurBlock.io: 94% lower AI cost per analyzed frame"></a>
+</p>
+<p>
+  <a href="https://github.com/horacioparisotto/incident-remediation-agent"><img src="assets/stackfactor.png" width="49%" alt="StackFactor.ai: same-day remediation agent"></a>
+  <a href="https://github.com/horacioparisotto/marketplace-firebase-patterns"><img src="assets/lit.png" width="49%" alt="Lit: Forbes-featured marketplace, led product and 3 developers"></a>
+</p>
+<p>
+  <a href="https://github.com/horacioparisotto/ai-code-review-agent"><img src="assets/code-review.png" width="49%" alt="AI code review agent: 750+ review comments mined into 29 conventions"></a>
+  <a href="https://solhaven-saga.vercel.app/?guest"><img src="assets/solhaven.png" width="49%" alt="Solhaven Saga: browser RPG, play as a guest"></a>
+</p>
+
 **[Tur.com](https://www.tur.com)** · Lead Engineer, Search & Discovery (Go). Travel marketplace for tours and experiences with 900K monthly users, on a Go backend with PostgreSQL, Elasticsearch and Redis on AWS. Designed the hybrid search (keyword + vector on Elasticsearch, OpenAI embeddings), live on web, iOS and Android: +26% clicks per search, no-result searches from 15% to 2.9%, and first result relevant on 72% → 86% of 1,057 real searches. Shipped RAG-based AI synonyms with human review, and reclassified the 6,102-product catalog into 90 subcategories with embeddings and GPT-4.1 mini (shipped behind feature flags, not yet enabled). Also built a Go CMS behind 45 landing pages, installment payments in 10 currencies, and a performance fix that took mobile Lighthouse from 43 to 61. 137 merged pull requests across 7 repositories. [Search patterns](https://github.com/horacioparisotto/hybrid-search-go) · [Catalog classification patterns](https://github.com/horacioparisotto/ai-catalog-classification)
 
 **[Starlead.app](https://starlead.app)** · Full-Stack Engineer (Automation). Back office for a digital marketing agency that used to write its clients' Meta Ads reports by hand. It pulls campaign data from the Meta Marketing API and emails the reports on its own: 72 a week to 36 clients. Idempotent sends, capped retries, read-only access and a dead-man's switch that alerts me if a report doesn't go out. Built solo, running at $0/month in infrastructure on Vercel, Firestore and GitHub Actions. [Code samples](https://github.com/horacioparisotto/scheduled-reports-patterns)
