@@ -47,6 +47,9 @@ Each chip opens the repository where it's used.
   <a href="https://github.com/horacioparisotto/multiplayer-game-patterns"><img src="assets/chips/chip-websockets.png" height="30" alt="WebSockets"></a>
 </p>
 
+<details>
+<summary><b>Full stack</b></summary>
+
 **Languages:** TypeScript, JavaScript, Go, Python, C++ (ESP32 firmware), HTML, CSS
 
 **Frontend & Mobile:** React, Next.js, React Native (iOS & Android), Tailwind CSS, Redux, Zustand, React Query
@@ -62,6 +65,8 @@ Each chip opens the repository where it's used.
 **Cloud & DevOps:** Docker, Kubernetes, AWS, Google Cloud Run, Terraform, Vercel, Cloudflare, GitHub Actions, Jest, Vitest, Sentry, PM2
 
 **Integrations:** Stripe, Mercado Pago, Twilio (WhatsApp Business), Resend, Webhooks, OAuth 2.0, JWT, Auth0
+
+</details>
 
 ---
 
