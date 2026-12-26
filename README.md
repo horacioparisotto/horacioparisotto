@@ -112,5 +112,5 @@ Lead Engineer (React Native). Curated influencer marketplace featured by Forbes:
 **AI Code Review Agent (Claude Code Skill)**<br>
 Confidential client (AI Agents). Mined 750+ review comments across 1,300+ pull requests into a knowledge base of 29 team conventions, then encoded it as a self-gating Claude Code skill that reviews real, open PRs and searches sibling code for the same bug. [Code samples](https://github.com/horacioparisotto/ai-code-review-agent)
 
-**[Solhaven Saga](https://solhaven-saga.vercel.app): A Multiplayer World in Your Browser**<br>
+**[Solhaven Saga](https://solhaven-saga.vercel.app): A Server-Authoritative Multiplayer World in Your Browser**<br>
 Personal project (Real-time multiplayer). A browser RPG built with Phaser 3, React and Colyseus. The server owns health, mana, movement and loot, and each player receives only their own map. [Play as a guest](https://solhaven-saga.vercel.app/?guest) · [Code samples](https://github.com/horacioparisotto/multiplayer-game-patterns)
