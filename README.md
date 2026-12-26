@@ -25,6 +25,8 @@ Each chip opens the repository where it's used.
   <a href="https://github.com/horacioparisotto/hybrid-search-go"><img src="assets/chips/chip-elasticsearch.png" height="30" alt="Elasticsearch"></a>
   <a href="https://github.com/horacioparisotto/hybrid-search-go"><img src="assets/chips/chip-go.png" height="30" alt="Go"></a>
   <a href="https://github.com/horacioparisotto/hybrid-search-go"><img src="assets/chips/chip-redis.png" height="30" alt="Redis"></a>
+  <a href="https://github.com/horacioparisotto/hybrid-search-go"><img src="assets/chips/chip-search-relevance.png" height="30" alt="Search Relevance"></a>
+  <a href="https://github.com/horacioparisotto/hybrid-search-go"><img src="assets/chips/chip-llm-as-judge.png" height="30" alt="LLM-as-Judge"></a>
   <a href="https://github.com/horacioparisotto/ai-catalog-classification"><img src="assets/chips/chip-evals.png" height="30" alt="Evals"></a>
   <a href="https://github.com/horacioparisotto/ai-catalog-classification"><img src="assets/chips/chip-embeddings.png" height="30" alt="Embeddings"></a>
   <a href="https://github.com/horacioparisotto/ai-catalog-classification"><img src="assets/chips/chip-human-in-the-loop.png" height="30" alt="Human-in-the-loop"></a>
@@ -40,11 +42,13 @@ Each chip opens the repository where it's used.
   <a href="https://github.com/horacioparisotto/firestore-cost-patterns"><img src="assets/chips/chip-firebase.png" height="30" alt="Firebase"></a>
   <a href="https://github.com/horacioparisotto/firestore-cost-patterns"><img src="assets/chips/chip-python.png" height="30" alt="Python"></a>
   <a href="https://github.com/horacioparisotto/firestore-cost-patterns"><img src="assets/chips/chip-gemini.png" height="30" alt="Gemini"></a>
+  <a href="https://github.com/horacioparisotto/firestore-cost-patterns"><img src="assets/chips/chip-structured-outputs.png" height="30" alt="Structured Outputs"></a>
   <a href="https://github.com/horacioparisotto/firestore-cost-patterns"><img src="assets/chips/chip-cost-optimization.png" height="30" alt="Cost Optimization"></a>
   <a href="https://github.com/horacioparisotto/ai-code-review-agent"><img src="assets/chips/chip-claude-code.png" height="30" alt="Claude Code"></a>
   <a href="https://github.com/horacioparisotto/marketplace-firebase-patterns"><img src="assets/chips/chip-react-native.png" height="30" alt="React Native"></a>
   <a href="https://github.com/horacioparisotto/multiplayer-game-patterns"><img src="assets/chips/chip-phaser.png" height="30" alt="Phaser"></a>
   <a href="https://github.com/horacioparisotto/multiplayer-game-patterns"><img src="assets/chips/chip-websockets.png" height="30" alt="WebSockets"></a>
+  <a href="https://github.com/horacioparisotto/multiplayer-game-patterns"><img src="assets/chips/chip-server-authoritative.png" height="30" alt="Server-authoritative"></a>
 </p>
 
 <details>
