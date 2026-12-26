@@ -113,7 +113,7 @@ Designed with StackFactor's CTO: when a SHIELD deployment gate blocks a non-comp
 **[Lit](https://forbes.com.mx/conoce-lit-app-la-startup-que-quiere-reinventar-el-marketing-de-influencers-en-latinoamerica/): React Native Influencer Marketplace (iOS & Android)**<br>
 Lead Engineer (React Native). Curated influencer marketplace featured by Forbes: brands list events, creators apply, chat with the brand, check in with a QR code at the venue and deliver content for review. Led product and 3 developers, reporting to the CEO, and took an outside team's unfinished draft to launch on Google Play and the App Store, with Mercado Pago plans, a Next.js admin panel and the marketing website. [Code samples](https://github.com/horacioparisotto/marketplace-firebase-patterns)
 
-**AI Code Review Agent (Claude Code Skill)**<br>
+**AI Code Review Agent: Claude Code Skill**<br>
 Confidential client (AI Agents). Mined 750+ review comments across 1,300+ pull requests into a knowledge base of 29 team conventions, then encoded it as a self-gating Claude Code skill that reviews real, open PRs and searches sibling code for the same bug. [Code samples](https://github.com/horacioparisotto/ai-code-review-agent)
 
 **[Solhaven Saga](https://solhaven-saga.vercel.app): A Server-Authoritative Multiplayer World in Your Browser**<br>
