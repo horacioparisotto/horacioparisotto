@@ -91,7 +91,7 @@ Each project links to a public repository with its core patterns as simplified, 
   <a href="https://solhaven-saga.vercel.app/?guest"><img src="assets/solhaven.png" width="49%" alt="Solhaven Saga: browser RPG, play as a guest"></a>
 </p>
 
-**[Tur.com](https://www.tur.com): Hybrid Search with Embeddings, RAG Synonyms & LLM Catalog Classification**<br>
+**[Tur.com](https://www.tur.com): Eval-Driven Hybrid Search, RAG Synonyms & LLM Catalog Classification**<br>
 Lead Engineer, Search & Discovery (Go). Travel marketplace for tours and experiences with 900K monthly users, on a Go backend with PostgreSQL, Elasticsearch and Redis on AWS. Designed the hybrid search (keyword + vector on Elasticsearch, OpenAI embeddings), live on web, iOS and Android: +26% clicks per search, no-result searches from 15% to 2.9%, and first result relevant on 72% → 86% of 1,057 real searches. Shipped RAG-based AI synonyms with human review, and reclassified the 6,102-product catalog into 90 subcategories with a two-stage pipeline (embeddings retrieve, GPT-4.1 mini decides; chosen over an agent after measuring), shipped behind feature flags, not yet enabled. Also built a Go CMS behind 45 landing pages, installment payments in 10 currencies, and a performance fix that took mobile Lighthouse from 43 to 61. 137 merged pull requests across 7 repositories. [Search patterns](https://github.com/horacioparisotto/hybrid-search-go) · [Catalog classification patterns](https://github.com/horacioparisotto/ai-catalog-classification)
 
 **[Starlead.app](https://starlead.app): Idempotent Meta Ads Reporting Pipeline**<br>
@@ -100,7 +100,7 @@ Full-Stack Engineer (Automation). Back office for a digital marketing agency tha
 **[Harristime.ca](https://harristime.ca): Gemini Scheduling Assistant (Structured Outputs) & Digital Signage**<br>
 Full-Stack Engineer (GCP). Arena scheduling and live digital signage in Canada: 30+ screens across 17 facilities for 10 organizations, including municipalities, with 37,000+ events for 600+ teams. Traced a runaway Firebase bill to queries loading the entire database history and cut it from $28K to $78 a year (−99.7%), then rebuilt the platform as a multi-venue system: a Gemini scheduling assistant with structured outputs, an ESP32 horn controller, automated league schedule sync in Python, and Docker on Google Cloud Run with Terraform. Migrated with zero downtime; 175 tests gate CI. [Code samples](https://github.com/horacioparisotto/firestore-cost-patterns)
 
-**[OurBlock.io](https://www.ourblock.io): Real-Time AI Vision & RAG Agent for Camera Security**<br>
+**[OurBlock.io](https://www.ourblock.io): Multi-Model AI Vision & RAG Agent for Camera Security**<br>
 Founder & Engineer (AI / Edge). 24/7 AI camera-security platform, in a live pilot on a rural property. Multi-provider AI vision (Claude + Gemini) with 94% lower AI cost per frame, RAG search over the event log (sqlite-vec + OpenAI embeddings), a tool-calling agent for natural-language investigations, an RTSP-to-HLS pipeline on FFmpeg, ElevenLabs voice alerts and a Twilio WhatsApp panic button. Runs on Node.js on a single mini PC on site, with no database server. [Code samples](https://github.com/horacioparisotto/ai-security-camera-patterns)
 
 **[StackFactor.ai](https://stackfactor.ai/shield): MCP Remediation Agent for SDLC Compliance**<br>
